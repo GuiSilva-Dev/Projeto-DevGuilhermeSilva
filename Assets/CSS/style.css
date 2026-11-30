@@ -175,6 +175,7 @@ html {
   overflow-x: hidden;
   /* Âncoras (#projects etc.) não ficam escondidas atrás do header fixo */
   scroll-padding-top: calc(var(--header-h) + 1rem);
+  scroll-behavior: smooth;
 }
 
 /* Remove o destaque azul ao tocar no mobile (só no html não basta no Android) */
@@ -565,7 +566,7 @@ body {
 
 /* Estilo do menu expandido que aparece ao clicar no hamburger */
 .menu-aberto {
-  background-color: rgba(0, 0, 0, 0.889);
+  background-color: rgba(0, 0, 0, 0.967);
   position: fixed;
   left: 0;
   top: 0;
