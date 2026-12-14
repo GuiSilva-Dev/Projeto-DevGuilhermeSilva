@@ -163,8 +163,6 @@ li {
   list-style: none
 }
 
-/* ---- base ---- */
-
 html {
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
   box-sizing: border-box;
@@ -222,7 +220,6 @@ body.no-scroll #backToTop {
   visibility: hidden;
 }
 
-/* Variáveis globais (único :root do arquivo) */
 :root {
   --color-black: #000000;
   --color-white: #ffffff;
@@ -231,15 +228,12 @@ body.no-scroll #backToTop {
   --primary-gradient: linear-gradient(135deg, #9419d2, #dc2430, #dc2449, #9a31cf);
   --shadow-color: rgba(102, 5, 53, 0.765);
 
-  /* Cores de destaque */
   --accent: #9b51e0;
   --accent-soft: #b98aff;
 
-  /* Gradientes: títulos de seção e hover de botões */
   --title-gradient: linear-gradient(135deg, #ff0000, #6a00ff);
   --hover-gradient: linear-gradient(135deg, #ff000091, #6a00ff8d);
 
-  /* Fonte monoespaçada dos títulos/labels */
   --font-mono: 'Courier New', Courier, monospace;
 
   /* Espaço vertical padrão entre as seções principais (cada seção soma 2x: em cima e embaixo).
@@ -375,38 +369,30 @@ body.no-scroll #backToTop {
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
 }
 
-
-/* ---- particles.js container ---- */
-
 #particles-js {
   width: 100%;
   height: 100dvh;
 }
 
-/* Estiliza a barra inteira */
 ::-webkit-scrollbar {
   width: 10px;
 }
 
-/* Fundo da barra */
 ::-webkit-scrollbar-track {
   background: linear-gradient(180deg, #000000, #000000), transparent 10%;
   border-radius: 10px;
 }
 
-/* Parte "rolável" (thumb) */
 ::-webkit-scrollbar-thumb {
   background: linear-gradient(180deg, #7f00ff, #e100ff);
   border-radius: 10px;
   transition: background 0.3s ease;
 }
 
-/* Quando passar o mouse em cima */
 ::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #e100ff, #7f00ff);
 }
 
-/* ESTILO TXT PRINCIPAL DO TOPO */
 body {
   font-family: var(--font-mono);
   margin: 0;
@@ -419,7 +405,6 @@ body {
   background-color: #000;
 }
 
-/* Estilo do cabeçalho fixo */
 .header {
 
   user-select: none;
@@ -455,7 +440,6 @@ body {
   }
 }
 
-/* Espaço reservado para o logo no topo */
 /* Tamanho pela altura do header (max-* mantém a proporção do logo) */
 .logo-topo img {
   display: block;
@@ -466,7 +450,6 @@ body {
   margin: 0 25px;
 }
 
-/* Menu */
 .menu {
   margin: 0 30px;
 
@@ -478,7 +461,6 @@ body {
   z-index: 100;
 }
 
-/* Botão de troca de idioma */
 .lang-toggle {
   cursor: pointer;
   background: transparent;
@@ -525,7 +507,6 @@ body {
   height: 64px;
 }
 
-/* SVG do ícone hamburguer */
 .hamburger svg {
   width: 100%;
   height: 100%;
@@ -534,7 +515,6 @@ body {
   padding: 0;
 }
 
-/* Estilo das linhas do ícone hamburguer */
 .line {
   fill: none;
   stroke: white;
@@ -547,24 +527,20 @@ body {
   padding: 0;
 }
 
-/* Linha superior e inferior do ícone */
 .line-top-bottom {
   stroke-dasharray: 12 63;
 }
 
-/* Menu aberto */
 .hamburger[aria-expanded="true"] svg {
   transform: rotate(-45deg);
 }
 
-/* Animação das linhas superior/inferior ao abrir o menu */
 .hamburger[aria-expanded="true"] svg .line-top-bottom {
   stroke-dasharray: 20 300;
   stroke-dashoffset: -32.42;
 }
 
 
-/* Estilo do menu expandido que aparece ao clicar no hamburger */
 .menu-aberto {
   background-color: rgba(0, 0, 0, 0.967);
   position: fixed;
@@ -583,14 +559,12 @@ body {
   visibility: hidden;
 }
 
-/* Quando o menu está ativo (aberto) */
 .menu-aberto.active {
   height: 100vh;
   opacity: 1;
   visibility: visible;
 }
 
-/* Container interno com os links de navegação */
 .nav-menu {
   width: 100%;
   height: 100%;
@@ -609,7 +583,6 @@ body {
   transition: opacity 0.5s ease-in-out;
 }
 
-/* Estilo dos links de navegação */
 .nav-menu a {
   user-select: none;
   text-decoration: none;
@@ -626,13 +599,11 @@ body {
   transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
 }
 
-/* Quando o menu está ativo, os links aparecem com animação */
 .menu-aberto.active .nav-menu a {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* Efeito hover nos links */
 .nav-menu a:hover {
   background: var(--hover-gradient);
   color: transparent;
@@ -734,7 +705,6 @@ body {
   }
 }
 
-/* Cursor pisca sem parar */
 @keyframes hero-blink {
   0% {
     opacity: 1;
@@ -776,7 +746,6 @@ body {
   justify-self: center;
 }
 
-/* Primário: gradiente já preenchido */
 .btn-button.hero-btn-primary {
   color: #fff;
   border-color: transparent;
@@ -812,7 +781,6 @@ body {
   box-shadow: 0 0 12px var(--accent);
 }
 
-/*******BOTAO SOCIAL********/
 .social-container {
   position: fixed;
   right: 20px;
@@ -935,7 +903,6 @@ body {
   border-radius: 50px;
 }
 
-/*******BOTAO BACKTOTOP******/
 .fixed-button {
   position: fixed;
   display: none;
@@ -974,9 +941,6 @@ body {
   color: #ffffff;
 }
 
-/*********SECTION SOBRE************/
-
-/* Estilo visual da seção */
 .sobre {
   color: white;
   max-width: 100%;
@@ -1144,7 +1108,6 @@ p {
   font-weight: 300;
 }
 
-/* ----------------------aayush button starts-------------------*/
 .btn-button {
   background-color: #110101;
   border-color: rgb(238, 181, 245);
@@ -1203,7 +1166,6 @@ p {
   box-shadow: 0px 0px 0px 0px rgba(236, 17, 17, 0.256);
 }
 
-/* Skills: grupos com título + chips (ícone decorativo + nome visível) */
 .sobre-skills {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -1277,8 +1239,6 @@ p {
   background-color: #2a1248;
   box-shadow: 0 0 10px rgba(155, 81, 224, .6);
 }
-
-/*=============================== GitHub Stats =============================== */
 
 .github-stats {
   color: white;
@@ -1370,7 +1330,6 @@ p {
   font-family: var(--font-mono);
 }
 
-/* Faixa de estatísticas full-width */
 .gh-hero-stats {
   display: flex;
   flex-wrap: wrap;
@@ -1466,8 +1425,6 @@ p {
   padding: 20px 0;
 }
 
-/*=============================== Projects Section =============================== */
-
 .projectSection {
   margin: auto;
   /* Mesmo tamanho do site publicado (card de 614x346 em 1920); o título em clamp() cabe no card */
@@ -1541,7 +1498,6 @@ p {
   transform: translateY(-5px);
 }
 
-/* Pseudo-elementos compartilhados */
 .projectCard::before,
 .projectCard::after {
   content: "";
@@ -1728,7 +1684,6 @@ p {
   transform: scale(0.6);
 }
 
-/* --- MOBILE --- */
 @media (max-width: 900px) {
   /* No mobile a barra customizada não deve aparecer (mantém a rolagem nativa) */
   ::-webkit-scrollbar {
@@ -1808,8 +1763,6 @@ p {
   }
 }
 
-/*******PORTFOLIO*********/
-
 .portfolio {
   max-height: 100%;
   max-width: 100%;
@@ -1827,15 +1780,12 @@ p {
   transition: transform 1s ease-in-out, opacity 1s ease-in-out;
 }
 
-/* Container que organiza os cards */
 .flex-portfolio {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 32px;
 }
-
-/* Estilização individual de cada card */
 
 .card {
   border-radius: 16px;
@@ -1851,13 +1801,11 @@ p {
   margin: auto;
 }
 
-/* Efeito ao passar o mouse sobre o card */
 .card:hover {
   transform: translateY(-10px);
   box-shadow: 0 12px 32px rgba(130, 2, 250, 0.6);
 }
 
-/* Estilo da imagem dentro do card */
 .card img {
 margin: 0 auto;
   width: 90%;
@@ -1870,13 +1818,11 @@ margin: 0 auto;
   transform: scale(1.05);
 }
 
-/* Área do conteúdo (texto) do card */
 .card-content {
   padding: 20px;
   text-align: left;
 }
 
-/* Tecnologias por categoria */
 .tech-groups {
     display: flex;
     flex-direction: column;
@@ -1918,7 +1864,6 @@ margin: 0 auto;
     font-size: 0.85em;
 }
 
-/* Efeito interativo quando passar o mouse por cima */
 .badge-tech:hover {
     background-color: var(--accent);
     color: #ffffff;
@@ -1965,7 +1910,6 @@ margin: 0 auto;
     box-shadow: 0 0 10px #ff8c3c;
 }
 
-/* Experiências em linha do tempo */
 .flex-portfolio .timeline {
   position: relative;
   width: 100%;
@@ -2007,7 +1951,6 @@ margin: 0 auto;
   border: 2px solid var(--accent-soft);
 }
 
-/* Posição atual: ponto preenchido com brilho */
 .is-current .timeline-dot {
   background: linear-gradient(135deg, #ff003c, #8000ff);
   border-color: #fff;
@@ -2113,8 +2056,6 @@ margin: 0 auto;
   color: var(--accent-soft);
   text-transform: none;
 }
-
-/********FORMULARIO********/
 
 .formulario {
   max-width: 100%;
@@ -2327,7 +2268,6 @@ textarea:user-invalid {
   opacity: 1;
 }
 
-/***********FOOTER**********/
 .footer {
   background-color: rgb(0, 0, 0);
   width: 100%;
@@ -2356,7 +2296,6 @@ textarea:user-invalid {
   transform: translateX(0);
 }
 
-/* Erro do GitHub: link para o perfil */
 .gh-error a {
   color: var(--accent-soft);
   text-decoration: underline;

@@ -1,7 +1,6 @@
 /* ===== NOTEBOOK PADRÃO (1025px–1440px): 1366x768, 1280x800, 1440x900 ===== */
 @media (min-width: 1025px) and (max-width: 1440px) {
 
-  /* ---------- Header / Menu ---------- */
   /* Altura vem de --header-h (style.css); logo dimensionado pela altura */
   .header {
     padding: 8px 1rem;
@@ -19,12 +18,10 @@
     font-size: 2rem;
   }
 
-  /* ---------- Hero ---------- */
   .hero-prompt {
     font-size: clamp(1.2rem, 2.2vw, 1.7rem);
   }
 
-  /* ---------- Sobre ---------- */
   /* Vertical vem de --section-space (style.css) */
   .sobre {
     padding-inline: 24px;
@@ -70,7 +67,6 @@
     font-size: 22px;
   }
 
-  /* ---------- Skills (ferramentas / stacks) ---------- */
   .sobre-skills {
     margin-top: 64px;
   }
@@ -79,7 +75,6 @@
     font-size: 1.25rem;
   }
 
-  /* ---------- GitHub Stats ---------- */
   .github-stats {
     padding-inline: 24px;
   }
@@ -88,7 +83,6 @@
     margin-top: 40px;
   }
 
-  /* ---------- Projetos ---------- */
   .projectSection {
     width: 48%;
   }
@@ -153,7 +147,6 @@
     font-size: 0.7rem;
   }
 
-  /* ---------- Experiências ---------- */
   .portfolio {
     padding-inline: 24px;
   }
@@ -182,7 +175,6 @@
     font-size: 0.75rem;
   }
 
-  /* ---------- Formulário / Contato ---------- */
   .container-contato {
     margin-bottom: 48px;
     /* Mesmo halo do site publicado nesta faixa */
@@ -208,7 +200,6 @@
 
 }
 
-/* ===== CSS RESPONSIVO ===== */
 @media (max-width: 1024px) {
   * {
     margin: 0;
@@ -412,7 +403,6 @@
     font-size: .85rem;
   }
 
-  /*******GITHUB STATS*******/
   .github-stats {
     padding-inline: 16px;
   }
@@ -426,7 +416,6 @@
     gap: 16px;
   }
 
-  /* Números em cards como no desktop */
   .gh-hero-stats {
     gap: 24px;
   }
@@ -446,8 +435,6 @@
     max-width: 420px;
     min-width: 260px;
   }
-
-  /*******PORTFOLIO*******/
 
   .projectSection {
     padding-inline: 0;
@@ -510,7 +497,6 @@
     right: 0;
   }
 
-  /*******EXPERIÊNCIA*******/
   /* Sem min-height de 100dvh: deixava um vão grande abaixo da linha do tempo */
   .portfolio {
     width: 100%;
@@ -616,7 +602,6 @@
     gap: 12px;
   }
 
-  /*******FORMULARIO********/
   .formulario {
     width: 100%;
     box-sizing: border-box;
@@ -754,14 +739,12 @@
 /* 768 entra aqui: tablet em pé não fica com o layout de celular */
 @media (min-width: 768px) and (max-width: 1024px) {
 
-  /* ---------- Hero ---------- */
   .inicio h1 {
     font-size: 4rem;
     white-space: nowrap;
   }
 
 
-  /* ---------- Sobre ---------- */
   .sobre {
     padding-inline: 40px;
   }
@@ -784,7 +767,6 @@
     height: 320px;
   }
 
-  /* ---------- Projetos ---------- */
   .projectSection {
     width: 90%;
   }
@@ -805,7 +787,6 @@
     font-size: 64px;
   }
 
-  /* ---------- Experiências ---------- */
   /* Largura útil para a linha do tempo (antes encolhia ao conteúdo: card de ~336px) */
   .container-portfolio {
     width: 100%;
