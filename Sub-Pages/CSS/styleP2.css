@@ -44,7 +44,6 @@ body {
   font-family: var(--font-mono);
 }
 
-/* Remove o destaque azul ao tocar no mobile */
 *,
 *::before,
 *::after {
@@ -198,7 +197,6 @@ button {
   border-radius: 8px;
 }
 
-/* Botão de idioma (mesmo estilo da home), no canto superior direito */
 .lang-toggle {
   position: absolute;
   top: 40px;
@@ -245,7 +243,6 @@ button {
   font-family: var(--font-mono);
 }
 
-/* Container que organiza os cards */
 .flex-portfolio {
   display: flex;
   flex-wrap: wrap;
@@ -253,8 +250,6 @@ button {
   gap: 30px;
   margin-top: 30px;
 }
-
-/* Estilização individual de cada card */
 
 .card {
   border-radius: 16px;
@@ -269,7 +264,6 @@ button {
   margin: 0 0 50px;
 }
 
-/* Estilo da imagem dentro do card */
 .card img {
   width: 100%;
   height: auto;
@@ -281,20 +275,17 @@ button {
   transform: scale(1.05);
 }
 
-/* Área do conteúdo (texto) do card */
 .card-content {
   padding: 20px;
   text-align: left;
 
 }
 
-/* Título do card */
 .card-content h2 {
   color: #a259ff;
   margin: 0 0 10px;
 }
 
-/* Parágrafo de descrição */
 .card-content p {
   font-size: 14px;
   color: #ccc;
@@ -349,7 +340,6 @@ button {
   text-transform: uppercase;
 }
 
-/* Linha de ícones das tecnologias usadas */
 .tecno {
   display: flex;
   flex-direction: row;
@@ -419,7 +409,6 @@ button {
   transform: translateY(-2px);
 }
 
-/*NOTEBOOK RESPONSIVO*/
 /* 1025px: em 1024 exato valia junto com o bloco de celular (max-width: 1024px) */
 @media (min-width:1025px) and (orientation: landscape) {
   * {
@@ -469,7 +458,6 @@ button {
   }
 }
 
-/*CELULAR RESPONSIVO*/
 @media (max-width: 1024px) {
   * {
     margin: 0;
